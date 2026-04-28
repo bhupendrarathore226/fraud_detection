@@ -96,8 +96,8 @@ class Transaction(BaseModel):
     is_new_merchant: Optional[int] = Field(0, description="1 = cardholder has never used this merchant before")
     device_type: Optional[str] = Field("unknown", description="Device used (mobile / web / pos / unknown)")
 
-    class Config:
-        json_schema_extra = {
+    model_config = {
+        "json_schema_extra": {
             "example": {
                 "amount_usd": 245.50,
                 "merchant_category": "grocery",
@@ -117,6 +117,7 @@ class Transaction(BaseModel):
                 "device_type": "mobile",
             }
         }
+    }
 
 
 class PredictionResult(BaseModel):
