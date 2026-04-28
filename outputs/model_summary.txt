@@ -1,0 +1,14 @@
+=== Fraud Detection Model Summary ===
+
+Date trained  : 2026-04-27 16:29:17
+AUC score     : 1.0000
+F1 Score      : 1.0000
+Models tried  : 10
+Best model    : gbm
+
+Top 5 features:
+  1. velocity_last_1h
+  2. distance_from_home_km
+  3. velocity_last_24h
+  4. merchant_country
+  5. merchant_category
